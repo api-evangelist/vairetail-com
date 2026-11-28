@@ -1,4 +1,4 @@
-# vairetail-com
+# visualAI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,5 +64,123 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-vairetail-com is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://vairetail.com/
+visualAI provides AI-powered product discovery solutions for e-commerce merchants, enabling natural‑language, color, and image search across Shopify stores. Founded by serial entrepreneur Joe Monastiero, the platform combines multimodal computer vision and large language models to deliver fast, accurate product recommendations, boosting conversion and shopper satisfaction. visualAI also offers a suite of GPT‑based tools such as shopperGPT, studioGPT, cleanerGPT, and catalogGPT, all designed to enhance catalog enrichment and search experiences.
+
+**Areas:** AI · e-commerce · product-discovery · Shopify · computer-vision
+
+## visualAI on APIs.io
+
+Everything profiled for visualAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/vairetail-com/](https://apis.io/providers/vairetail-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [discoverGPT](https://apis.io/apis/vairetail-com/discovergpt/) — Unified REST API and MCP gateway for agency partners and developers offering search, data cleaning, feeds & GEO, and virtual try-on.
+- [visualAI API](https://apis.io/apis/vairetail-com/vairetail-com-api/) — visualAI API as documented publicly. Contract generated from the documentation by API Evangelist (2026-11-27); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1CleanerProductsResponse](https://apis.io/schemas/vairetail-com/vairetail-com-get-api-v1-cleaner-products-response/)
+- [GetApiV1DemoQueriesResponse](https://apis.io/schemas/vairetail-com/vairetail-com-get-api-v1-demo-queries-response/)
+- [GetApiV1SearchlookupTrendingResponse](https://apis.io/schemas/vairetail-com/vairetail-com-get-api-v1-searchlookup-trending-response/)
+- [GetApiV1VisibilityProductsResponse](https://apis.io/schemas/vairetail-com/vairetail-com-get-api-v1-visibility-products-response/)
+- [GetApiV1VisibilityScoreResponse](https://apis.io/schemas/vairetail-com/vairetail-com-get-api-v1-visibility-score-response/)
+- [PostApiV1CleanerProductsResponse](https://apis.io/schemas/vairetail-com/vairetail-com-post-api-v1-cleaner-products-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vairetail Com Context](https://apis.io/jsonld/vairetail-com/vairetail-com-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [visualAI API Rules](https://apis.io/rules/vairetail-com/vairetail-com-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [visualAI Domain Security](https://apis.io/security/vairetail-com/vairetail-com-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [visualAI Plans Pricing](https://apis.io/plans/vairetail-com/vairetail-com-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://vairetail.com/)
+- [Pricing](https://vairetail.com/pricing)
+- [Blog](https://vairetail.com/blog)
+- [Privacy policy](https://vairetail.com/privacy-policy)
+
+## API Evangelist rating
+
+**Kin Score 38.4** — thin · rubric 0.30.0 · scored 2026-11-27
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 11.9 |
+| Access clarity | 40.0 |
+
+**Agent readiness 34.0** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 13.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vairetail-com/](https://apis.io/providers/vairetail-com/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for visualAI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/vairetail-com/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
